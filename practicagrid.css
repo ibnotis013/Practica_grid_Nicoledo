@@ -1,0 +1,146 @@
+/* Variables globales de colores */
+:root{
+--color-principal:#e05a9d;
+--color-oscuro:#1e2430;
+--color-claro:#f2f2f2;
+--color-borde:#101522;
+}
+
+/* Reset básico del documento */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Estilo general del body */
+body{
+background:var(--color-claro);
+padding:2rem;
+}
+
+/* Layout principal usando CSS GRID */
+main{
+display:grid;
+gap:1.5rem;
+}
+
+/* GRID superior con filosofía, imagen e intereses */
+header{
+display:grid;
+grid-template-columns:1fr 2fr 1fr;
+gap:1.5rem;
+margin-bottom:1.5rem;
+}
+
+/* Estilo de tarjetas generales */
+article, aside, figure{
+background:white;
+border:3px solid var(--color-borde);
+padding:1.5rem;
+box-shadow:8px 8px 0 var(--color-borde);
+}
+
+/* Tarjeta de filosofía */
+.filosofia{
+background:var(--color-principal);
+color:white;
+}
+
+/* Estilo de las imágenes */
+figure img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.sobre-mi img{
+    width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.imagen-chip img{
+    height: 100%;
+}
+/* Lista de intereses */
+.intereses ul{
+list-style:none;
+margin-top:1rem;
+}
+
+/* Línea separadora en cada interés */
+.intereses li{
+padding:0.4rem 0;
+border-bottom:2px solid var(--color-borde);
+}
+
+/* Grid de la sección sobre mí */
+.sobre-mi{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:1.5rem;
+margin-bottom:1.5rem;
+}
+
+/* Grid de la sección ecosistema */
+.ecosistema{
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:1.5rem;
+}
+
+/* Estilo de los proyectos */
+.proyecto a{
+display:inline-block;
+margin-top:1rem;
+padding:0.5rem 1rem;
+border:2px solid var(--color-borde);
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+/* Hover para enlaces de proyectos */
+.proyecto a:hover{
+background:var(--color-oscuro);
+color:white;
+}
+
+/* Estilo del footer */
+footer{
+margin-top:2rem;
+text-align:center;
+font-size:0.9rem;
+}
+
+/* Diseño responsive para tablets */
+@media(max-width:900px){
+
+header{
+grid-template-columns:1fr;
+}
+
+.sobre-mi{
+grid-template-columns:1fr;
+}
+
+.ecosistema{
+grid-template-columns:1fr;
+}
+
+}
+
+/* Diseño responsive para móviles */
+@media(max-width:600px){
+
+body{
+padding:1rem;
+}
+
+article, aside, figure{
+padding:1rem;
+}
+
+}
